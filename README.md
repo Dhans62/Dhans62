@@ -33,6 +33,9 @@ I'm a student who codes as a hobby — mostly exploring **software development**
 <a href="https://github.com/Dhans62/image-add-txt"><img src="https://img.shields.io/badge/image--add--txt-1F2A44?style=for-the-badge&logo=github&logoColor=8892B0"/></a>
 <br/><br/>
 
+<a href="https://github.com/Dhans62/netra"><img src="https://img.shields.io/badge/netra-1F2A44?style=for-the-badge&logo=github&logoColor=8892B0"/></a>
+<br/><br/>
+
 <a href="https://github.com/Dhans62/Dhans62"><img src="https://img.shields.io/badge/Dhans62-1F2A44?style=for-the-badge&logo=github&logoColor=8892B0"/></a>
 <br/><br/>
 
@@ -43,9 +46,6 @@ I'm a student who codes as a hobby — mostly exploring **software development**
 <br/><br/>
 
 <a href="https://github.com/Dhans62/converter-teks-to-latin"><img src="https://img.shields.io/badge/converter--teks--to--latin-1F2A44?style=for-the-badge&logo=github&logoColor=8892B0"/></a>
-<br/><br/>
-
-<a href="https://github.com/Dhans62/trigger-wheel-generator"><img src="https://img.shields.io/badge/trigger--wheel--generator-1F2A44?style=for-the-badge&logo=github&logoColor=8892B0"/></a>
 <br/><br/>
 
 <!-- REPO-LIST:END -->
